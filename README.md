@@ -1,24 +1,21 @@
-# README
+# md-viewer
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Markdown knowledge base with search. A Rails 8 lab for reading a vault in the browser.
 
-Things you may want to cover:
+| | |
+|---|---|
+| **Status** | lab |
+| **House** | Workbench |
+| **Stack** | Rails 8 |
 
-* Ruby version
+Sibling of [obsidian-webspace](https://github.com/supershxck/obsidian-webspace). The published vault path is that repo; this one is the Rails experiment.
 
-* System dependencies
+## Quick start
 
-* Configuration
+```bash
+bundle install
+bin/rails db:prepare
+bin/rails server
+```
 
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Open http://localhost:3000
